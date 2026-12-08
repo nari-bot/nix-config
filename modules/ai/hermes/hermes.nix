@@ -1,6 +1,7 @@
 { den, inputs, ... }: {
   den.aspects.ai.hermes = {
     includes = with den.aspects; [
+      ai.hermes.telegram
       ai.omniroute
       virtualization.docker
     ];
