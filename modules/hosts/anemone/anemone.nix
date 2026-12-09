@@ -14,6 +14,7 @@
 
       desktop.niri
       desktop.plasma
+      desktop.plasmaBigscreen
       desktop.sddm
 
       editors.arduino
