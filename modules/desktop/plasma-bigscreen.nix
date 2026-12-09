@@ -8,10 +8,7 @@
 
         environment.systemPackages = with pkgs; [ kdePackages.plasma-bigscreen ];
 
-        services.displayManager = {
-          sessionPackages = [ pkgs.kdePackages.plasma-bigscreen ];
-          defaultSession = lib.mkForce "plasma-bigscreen-wayland";
-        };
+        services.displayManager.sessionPackages = [ pkgs.kdePackages.plasma-bigscreen ];
 
         environment.etc."xdg/kwinrc".text = ''
           [Wayland]

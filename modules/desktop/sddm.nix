@@ -4,7 +4,7 @@
     nixos = {
       services.displayManager = {
         # Do not hardcode specific DE/Compositor
-        defaultSession = lib.mkOverride 1000 null;
+        defaultSession = lib.mkForce null;
 
         sddm = {
           enable = true;
