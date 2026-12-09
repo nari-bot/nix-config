@@ -1,8 +1,8 @@
 { den, ... }:
 {
   den.aspects.services.wayvnc = {
-    nixos = { pkgs, ... }: {
-      environment.systemPackages = [ pkgs.wayvnc ];
+    nixos = {
+      programs.wayvnc.enable = true;
       security.pam.services.wayvnc.enable = true;
     };
   };
