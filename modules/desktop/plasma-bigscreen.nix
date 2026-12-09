@@ -12,10 +12,10 @@
       };
 
     homeManager = { pkgs, ... }: {
-      home.file.".config/plasma-bigscreen/kwin/kwinrc".text = ''
+      home.file.".config/plasma-bigscreen/kwinrc".text = ''
         [Wayland]
-        InputMethod=${pkgs.kdePackages.plasma-keyboard}/share/applications/org.kde.plasma.keyboard.desktop
-        VirtualKeyboardMode=2
+        InputMethod[$i]=${pkgs.kdePackages.plasma-keyboard}/share/applications/org.kde.plasma.keyboard.desktop
+        VirtualKeyboardMode[$i]=2
       '';
     };
   };
